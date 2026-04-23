@@ -11,7 +11,7 @@ go get github.com/telesink/telesink-go
 ## Configuration
 
 ```bash
-export TELESINK_ENDPOINT=https://app.telesink.com/api/v1/sinks/your_sink_token_here/events
+export TELESINK_ENDPOINT="https://app.telesink.com/api/v1/sinks/your_sink_token_here/events"
 ```
 
 To disable (tests/dev):
